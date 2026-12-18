@@ -10,9 +10,16 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/resize-observer/)** | **[npm](https://www.npmjs.com/package/@stackline/resize-observer)** | **[Issues](https://github.com/alexandroit/resize-observer/issues)** | **[Repository](https://github.com/alexandroit/resize-observer)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.7`
 
 ---
+
+## What's new in 1.0.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 21).
 
 ## Why this package?
 
@@ -22,7 +29,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/resize-observer@1.0.6` |
+| Package | `@stackline/resize-observer@1.0.7` |
 | API target | `See the package-specific API reference` |
 | Supported Node.js | `>=18` |
 | License | `Apache-2.0` |
